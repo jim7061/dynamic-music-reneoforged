@@ -1,0 +1,787 @@
+{
+  "songs": [
+    {
+      "sound": "dynmus:vanilla.minecraft",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.haggstrom",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.sweden",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.key",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.clark",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.danny",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.subwoofer_lullaby",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.wet_hands",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.dry_hands",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.mice_on_venus",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.living_mice",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.oxygene",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.a_familiar_room",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.komorebi",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.an_ordinary_day",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.floating_dream",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.left_to_bloom",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.one_more_day",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.stand_tall",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.wending",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.bromeliad",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.featherfall",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "day",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.floating_dream",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "night"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.comforting_memories",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "night"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.echo_in_the_wind",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "night"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.ancestry",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "night"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.yakusoku",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "night"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.subwoofer_lullaby",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "night"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.beginning_2",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "night"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.moog_city_2",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "night"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.floating_trees",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "time": "night"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.aerie",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "weather": "rain"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.firebugs",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "weather": "rain"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.labyrinthine",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "weather": "rain"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.comforting_memories",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "weather": "rain"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.echo_in_the_wind",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "weather": "rain"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.floating_dream",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "weather": "rain"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.mutation",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "weather": "rain"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.watcher",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "weather": "thunder"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.endless",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "weather": "thunder"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.echo_in_the_wind",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "weather": "thunder"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.mutation",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "weather": "thunder"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.ancestry",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "weather": "thunder"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.comforting_memories",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "temperature": "cold",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.one_more_day",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "temperature": "cold",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.echo_in_the_wind",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "temperature": "cold",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.wending",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "temperature": "cold",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.ancestry",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "temperature": "cold",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.mice_on_venus",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "temperature": "cold",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.crescent_dunes",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "temperature": "hot",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.an_ordinary_day",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "temperature": "hot",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.dry_hands",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "temperature": "hot",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.eld_unknown",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "temperature": "hot",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.komorebi",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "none",
+        "temperature": "hot",
+        "weather": "clear"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.infinite_amethyst",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "shallow"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.left_to_bloom",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "shallow"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.stand_tall",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "shallow"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.featherfall",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "shallow"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.ancestry",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "shallow"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.infinite_amethyst",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "mid"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.echo_in_the_wind",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "mid"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.pokopoko",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "mid"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.puzzlebox",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "mid"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.wending",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "mid"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.ancestry",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "mid"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.deeper",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "deep"
+      },
+      "weight": 2
+    },
+    {
+      "sound": "dynmus:vanilla.endless",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "deep"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.eld_unknown",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "deep"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.watcher",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "deep"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.echo_in_the_wind",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "cave": "deep"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.axolotl",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "submerged": true
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.dragon_fish",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "submerged": true
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.shuniji",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "submerged": true
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.aria_math",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "gamemode": "creative"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.biome_fest",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "gamemode": "creative"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.blind_spots",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "gamemode": "creative"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.dreiton",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "gamemode": "creative"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.haunt_muskie",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "gamemode": "creative"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.taswell",
+      "contexts": {
+        "dimension": "minecraft:overworld",
+        "gamemode": "creative"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.the_end",
+      "contexts": {
+        "dimension": "minecraft:the_end"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.alpha",
+      "contexts": {
+        "dimension": "minecraft:the_end",
+        "gamemode": "creative"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.ballad_of_the_cats",
+      "contexts": {
+        "dimension": "minecraft:the_nether"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.concrete_halls",
+      "contexts": {
+        "dimension": "minecraft:the_nether"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.chrysopoeia",
+      "contexts": {
+        "dimension": "minecraft:the_nether"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.dead_voxel",
+      "contexts": {
+        "dimension": "minecraft:the_nether"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.rubedo",
+      "contexts": {
+        "dimension": "minecraft:the_nether"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.so_below",
+      "contexts": {
+        "dimension": "minecraft:the_nether"
+      },
+      "weight": 1
+    },
+    {
+      "sound": "dynmus:vanilla.warmth",
+      "contexts": {
+        "dimension": "minecraft:the_nether"
+      },
+      "weight": 1
+    }
+  ]
+}

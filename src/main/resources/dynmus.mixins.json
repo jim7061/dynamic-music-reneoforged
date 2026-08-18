@@ -1,0 +1,15 @@
+{
+  "required": false,
+  "package": "com.jrh.dynmus.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "mixins": [],
+  "client": [
+    "SimpleSoundInstancePitchMixin",
+    "BiomeAmbientSoundsHandlerMoodMixin",
+    "MusicManagerHoldMixin"
+  ]
+}

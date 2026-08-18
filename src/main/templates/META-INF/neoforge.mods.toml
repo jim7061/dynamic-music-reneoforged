@@ -1,0 +1,88 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="https://github.com/jim7061/dynamic-music-reneoforged/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="${mod_authors}"
+displayURL="https://github.com/jim7061/dynamic-music-reneoforged"
+description='''
+Dynamic Music Reneoforged — a NeoForge 1.21.1 fork of LudoCrypt's Dynamic Music
+(via celeri's Dynamic Music Updated). Context-aware background music: cave depth
+tiers, hot/cold biomes, weather, time of day and underwater submersion each get
+their own track pools, plus the original's time-anchored pitch shifting. Ships
+vanilla music only; players can add their own .ogg tracks via config/dynmus/.
+Built additively on NeoForge's SelectMusicEvent: music added by other dimensions
+and mods is never overridden.
+'''
+
+[[mixins]]
+config="${mod_id}.mixins.json"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="CLIENT"
+
+# Compat targets are all OPTIONAL; each integration only activates when its target
+# is present, and ordering AFTER ensures their classes load first when they are.
+
+# Battle Music (nekotune): we yield ambient selection while its combat music plays,
+# read via reflection only (its license is ARR; nothing is compiled against it).
+[[dependencies.${mod_id}]]
+    modId="battlemusic"
+    type="optional"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="CLIENT"
+
+# Delay mods: we never touch MusicManager.nextSongDelay, so either mod owns the
+# inter-track delay unchallenged. Detected only for logging/diagnostics.
+[[dependencies.${mod_id}]]
+    modId="constantmusic"
+    type="optional"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="CLIENT"
+
+[[dependencies.${mod_id}]]
+    modId="music_delay_reducer"
+    type="optional"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="CLIENT"
+
+# Dimension/music mods we must never fight: their non-minecraft-namespace music
+# always wins in our SelectMusicEvent listener.
+[[dependencies.${mod_id}]]
+    modId="aether"
+    type="optional"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="CLIENT"
+
+[[dependencies.${mod_id}]]
+    modId="fancymenu"
+    type="optional"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="CLIENT"
+
+[[dependencies.${mod_id}]]
+    modId="vanillabackport"
+    type="optional"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="CLIENT"
